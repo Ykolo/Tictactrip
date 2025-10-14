@@ -19,6 +19,14 @@ export const checkLimit = (token: string, wordCount: number): boolean => {
   if (info.wordUsed + wordCount > LIMIT) return false;
 
   info.wordUsed += wordCount;
+  console.log(
+    "Token:",
+    token,
+    "Used:",
+    info?.wordUsed,
+    "Now adding:",
+    wordCount
+  );
   return true;
 };
 
