@@ -8,9 +8,9 @@ export default function HomePage() {
 
         <p className="text-lg text-gray-700 leading-relaxed">
           Ce projet a été réalisé dans le cadre du test technique
-          <strong> Full Stack Developer – TicTacTrip</strong>.
+          <strong> Full Stack Developer TicTacTrip</strong>.
           <br />
-          Il s’agit d’une <strong>API REST</strong> développée avec
+          Il s&apos;agit d&apos;une <strong>API REST</strong> développée avec
           <strong> Next.js (App Router)</strong> et
           <strong> TypeScript</strong>, permettant de justifier un texte à
           <strong> 80 caractères par ligne</strong>.
@@ -25,7 +25,8 @@ export default function HomePage() {
               <code className="bg-gray-100 px-2 py-1 rounded">
                 POST /api/token
               </code>{" "}
-              → Génère un token d’authentification unique à partir d’un email.
+              → Génère un token d&apos;authentification unique à partir
+              d&apos;un email.
             </li>
             <li>
               <code className="bg-gray-100 px-2 py-1 rounded">
@@ -38,7 +39,7 @@ export default function HomePage() {
 
         <div className="p-4 bg-white rounded-2xl shadow-md text-left">
           <h2 className="text-2xl font-semibold mb-2">
-            📘 Exemple d’utilisation
+            📘 Exemple d&apos;utilisation
           </h2>
           <p className="text-sm text-gray-800">
             1️⃣ Obtenir un token :
