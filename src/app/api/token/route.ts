@@ -22,7 +22,11 @@ export async function POST(req: Request) {
     tokens.set(email, token);
 
     return NextResponse.json({ token });
-  } catch (err) {
-    return NextResponse.json({ error: "Invalid JSON body" }, { status: 400 });
+  } catch (error: unknown) {
+    if (error instanceof Error) {
+      return NextResponse.json({ error: error.message }, { status: 400 });
+    } else {
+      return NextResponse.json({ error: "Unknown error" }, { status: 500 });
+    }
   }
 }

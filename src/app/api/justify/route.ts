@@ -37,7 +37,11 @@ export const POST = async (req: NextRequest) => {
     return new Response(justified, {
       headers: { "Content-Type": "text/plain; charset=utf-8" },
     });
-  } catch (error: any) {
-    return NextResponse.json({ error: error.message }, { status: 400 });
+  } catch (error: unknown) {
+    if (error instanceof Error) {
+      return NextResponse.json({ error: error.message }, { status: 400 });
+    } else {
+      return NextResponse.json({ error: "Unknown error" }, { status: 500 });
+    }
   }
 };

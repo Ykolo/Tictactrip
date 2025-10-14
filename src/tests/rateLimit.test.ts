@@ -20,14 +20,14 @@ describe("Système de limitation (rate limiter)", () => {
     const token = "reset";
     checkLimit(token, 79_999);
 
-    // Simule un jour plus tard
     const vraiNow = Date.now;
-    (Date as any).now = () => vraiNow() + 24 * 60 * 60 * 1000 + 10;
+    const fakeNow = vraiNow() + 24 * 60 * 60 * 1000 + 10;
+
+    (globalThis.Date as unknown as { now: () => number }).now = () => fakeNow;
 
     const resultat = checkLimit(token, 100);
     expect(resultat).toBe(true);
 
-    // Restaure la fonction d'origine
-    (Date as any).now = vraiNow;
+    (globalThis.Date as unknown as { now: () => number }).now = vraiNow;
   });
 });
