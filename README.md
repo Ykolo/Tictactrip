@@ -13,3 +13,7 @@ L’objectif est de démontrer ta maîtrise du **Full Stack TypeScript**, des **
 | Rate limiting   | Implémentation interne (pas de lib externe) |
 | Tests unitaires | Vitest                                      |
 | Versionnement   | Git + GitHub                                |
+
+## L'URL Public
+
+https://tictactrip-exercice.vercel.app/
